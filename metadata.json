@@ -1,0 +1,6 @@
+{
+  "name": "Kids App Guardian",
+  "description": "Biometric-based parental app access control, protected child launcher, schedules, temporary unlocks, and access history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

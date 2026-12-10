@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Kids App Guardian</string>
+    <string name="accessibility_service_label">Kids App Guardian Protection</string>
+    <string name="accessibility_service_description">Monitors foreground app launches locally on-device so restricted apps display the parent biometric lock screen. Never reads screen content, keystrokes, or personal data.</string>
+    <string name="notification_channel_guardian">Guardian Protection Service</string>
+    <string name="notification_channel_guardian_desc">Shows active parental app protection status and temporary unlock timers.</string>
+    <string name="notification_guardian_active_title">Kids App Guardian Active</string>
+    <string name="notification_guardian_active_body">Monitoring restricted apps on this device.</string>
+    <string name="biometric_prompt_parent_title">Parent Verification Required</string>
+    <string name="biometric_prompt_parent_subtitle">Authenticate to manage parental controls</string>
+    <string name="biometric_prompt_unlock_subtitle">Verify parent identity to unlock %1$s</string>
+    <string name="biometric_prompt_negative_pin">Use Parent PIN</string>
+    <string name="cd_guardian_logo">Kids App Guardian protective shield</string>
+    <string name="cd_app_icon">%1$s app icon</string>
+    <string name="cd_locked_badge">Locked app</string>
+    <string name="cd_approved_badge">Approved app</string>
+    <string name="cd_temp_unlock_badge">Temporarily unlocked</string>
+    <string name="cd_back_button">Navigate back</string>
+</resources>
